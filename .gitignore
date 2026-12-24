@@ -1,0 +1,15 @@
+# runtime / local config (never commit)
+coo_speak_bridge/config.json
+control/coo_speak_bridge/config.json
+.env
+*.pid
+*.log
+*.status.json
+State/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+control/rig_arm_3d/state/
+control/rig_arm_3d/logs/
+control/world/*-latest.json

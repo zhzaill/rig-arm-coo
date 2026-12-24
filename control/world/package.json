@@ -1,0 +1,10 @@
+{
+  "name": "cortico-world-rig-arm",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./world.js",
+  "keywords": ["cortico-world"],
+  "cortico": { "kind": "world", "api": 6, "displayName": "卡卡 · RIG-Arm 真机" },
+  "scripts": { "test": "node --test world.test.mjs body.test.mjs" }
+}

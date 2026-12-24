@@ -1,0 +1,3 @@
+# Python deps for control/rig_arm_3d (tested with Python 3.11 on Windows)
+mujoco==3.11.0
+numpy>=2.0

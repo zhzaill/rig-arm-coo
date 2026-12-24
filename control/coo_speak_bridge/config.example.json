@@ -1,0 +1,15 @@
+{
+  "cooDataDir": "C:\\Coo\\data\\home\\companion\\data",
+  "deviceMcpUrl": "http://192.168.1.20/mcp",
+  "deviceTimeoutMs": 12000,
+  "gatewayHealthUrl": "http://127.0.0.1:18090/health",
+  "gatewayCheckMs": 1500,
+  "pollMs": 100,
+  "maxCharsPerCall": 300,
+  "skipHistory": true,
+  "dryRun": false,
+  "retries": 1,
+  "queueLimit": 16,
+  "logDir": "logs",
+  "statusFile": "bridge.status.json"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rig-arm-coo-voice",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node check.mjs",
+    "start": "node server.mjs",
+    "test": "node --test server.test.mjs server.audio.test.mjs server.camera.test.mjs ../world/world.test.mjs ../bridge/bridge.test.mjs"
+  },
+  "dependencies": {
+    "remote-world-client": "0.1.1"
+  }
+}
