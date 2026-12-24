@@ -70,6 +70,7 @@ git apply --binary /path/to/rig-arm-coo/firmware/patches/0001-rig-arm-3.8.2-to-c
 ## 许可与署名
 
 - 本项目的原创控制源码、文档与固件修改：**Apache License 2.0**，见 [`LICENSE`](LICENSE)。
+- 上游生态：**Cortico** 框架（Pal-AI-Lab/Cortico）为 **MIT**；Coo 的桌面宿主 **Coopanion**（Pal-AI-Lab/Coopanion）为 **AGPL-3.0-or-later**（含 Steamworks 第 7 条附加许可）。两者均未在本仓库捆绑，只通过公开/本机接口使用。
 - 官方 RIG-Arm 与 luwu_mjlab 按其 **Apache-2.0** 条款署名使用；`rig_local` 仓库在打包时未声明许可证，其代码只作为补丁中必要的上游内容保留，本项目不重新许可它。
 - 完整归属、修改声明与第三方依赖见 [`NOTICE.md`](NOTICE.md)。
 
